@@ -1,0 +1,6 @@
+{
+  "name": "Government College Zira",
+  "description": "Educational website for Government College Zira featuring notices, academic programs, and campus life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

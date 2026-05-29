@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-marquee-vertical: marquee-vertical 25s linear infinite;
+  
+  @keyframes marquee-vertical {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-50%); }
+  }
+}
+
+/* Custom Scrollbar for Notices */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Pause animation class used in Notices component */
+.pause-animation {
+  animation-play-state: paused;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
